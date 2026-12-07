@@ -12,7 +12,7 @@
    '<p>موقع تعريفي احترافي لنشاطك أو محلك، يشمل <strong>دومين خاص وبريد إلكتروني احترافي</strong>.</p>'+
    '<div class="pm-price"><div><s>800 ر.س</s><b>550 ر.س</b></div><small>وفّر 250 ريالًا وابدأ حضورك الرقمي</small></div>'+
    '<div class="pm-cd" aria-live="off"><div><b data-u="d">00</b><span>يوم</span></div><div><b data-u="h">00</b><span>ساعة</span></div><div><b data-u="m">00</b><span>دقيقة</span></div><div><b data-u="s">00</b><span>ثانية</span></div></div>'+
-   '<a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/967783619421?text='+encodeURIComponent(msg)+'">احجز العرض عبر واتساب الآن</a>'+
+   '<a class="btn-whatsapp w-full" target="_blank" rel="noopener" href="https://wa.me/967783619421?text='+encodeURIComponent(msg)+'">احجز العرض عبر واتساب الآن</a>'+
    '</div>';
   document.body.appendChild(el);
   var closeBtn=el.querySelector('.pm-x'),last=null,timer;
