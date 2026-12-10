@@ -16,7 +16,7 @@
 <body>
 <header class="site-header">
  <div class="wrap nav">
-  <a href="/#top" aria-label="أحمد التميمي للتسويق الرقمي – الصفحة الرئيسية"><img src="/images/logo.png" alt="أحمد التميمي للتسويق الرقمي"></a>
+  <a href="/#top" aria-label="أحمد التميمي للتسويق الرقمي – الصفحة الرئيسية"><img src="/images/logo.png" alt="أحمد التميمي للتسويق الرقمي" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'brand-text',textContent:'أحمد التميمي للتسويق الرقمي'}))"></a>
   <nav class="links" aria-label="القائمة الرئيسية">
    <a href="/#top">الرئيسية</a><a href="/#services">خدماتنا</a><a href="/#portfolio">أعمالنا</a><a href="/#about">من نحن</a><a href="/#contact">تواصل معنا</a>
   </nav>
@@ -24,7 +24,7 @@
   <button class="burger" id="bg" aria-label="فتح القائمة"><i class="fa-solid fa-bars"></i></button>
  </div>
  <div class="ov" id="ov">
-  <div class="ov-top"><a href="/#top"><img src="/images/logo.png" alt="أحمد التميمي للتسويق الرقمي" style="height:3rem"></a><button class="burger" id="bx" aria-label="إغلاق القائمة" style="display:inline-flex;align-items:center;justify-content:center"><i class="fa-solid fa-xmark"></i></button></div>
+  <div class="ov-top"><a href="/#top"><img src="/images/logo.png" alt="أحمد التميمي للتسويق الرقمي" style="height:3rem" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'brand-text',textContent:'أحمد التميمي للتسويق الرقمي'}))"></a><button class="burger" id="bx" aria-label="إغلاق القائمة" style="display:inline-flex;align-items:center;justify-content:center"><i class="fa-solid fa-xmark"></i></button></div>
   <nav>
    <a href="/#top"><span>الرئيسية</span><i class="fa-solid fa-house"></i></a>
    <a href="/#services"><span>خدماتنا</span><i class="fa-solid fa-layer-group"></i></a>
@@ -47,25 +47,33 @@
 <section id="social" class="pad surface"><div class="wrap"><p class="kicker">إدارة صفحات التواصل الاجتماعي</p><h2 class="sec-t">باقات شهرية لإدارة صفحاتك ومحتواها</h2><p class="sec-p">خطط شهرية واضحة لإدارة صفحات فيسبوك وإنستجرام، تشمل كتابة المحتوى والنشر والتفاعل مع المتابعين وتقارير الأداء.</p><div class="pgrid" id="g-social" style="align-items:start"></div><div class="notes"><b style="font-size:.88rem">ملاحظات مهمة</b><ol id="notes"></ol></div></div></section>
 <section id="video" class="pad"><div class="wrap"><p class="kicker">الفيديوهات الإعلانية</p><h2 class="sec-t">فيديوهات إعلانية بالذكاء الاصطناعي</h2><p class="sec-p">فيديوهات إعلانية احترافية لعرض منتجاتك وخدماتك بطريقة جذابة، جاهزة للنشر على صفحاتك وحملاتك.</p><div class="pgrid two" id="g-video"></div></div></section>
 <section id="design" class="pad surface"><div class="wrap"><p class="kicker">التصاميم والهوية التجارية</p><h2 class="sec-t">تصاميم تسويقية بأسعار مناسبة</h2><p class="sec-p">تصاميم إعلانية ومنشورات تسويقية جاهزة للنشر، تعكس صورة مشروعك وتجذب انتباه عملائك.</p><div class="pgrid two" id="g-design"></div><div class="notes" style="text-align:center;max-width:56rem;margin-inline:auto;margin-top:1.5rem"><b><i class="fa-solid fa-star" style="color:var(--accent-color)"></i> أسعار خاصة للمتعاقدين</b><p style="margin-top:.5rem;font-size:.88rem;line-height:2;color:var(--text-muted)">للعملاء المتعاقدين على باقات شهرية أو أكثر من خدمة، تتوفر أسعار خاصة. تواصل معنا لمعرفة التفاصيل.</p></div></div></section>
-<section id="web" class="pad"><div class="wrap why">
- <div><p class="kicker">تصميم المواقع التعريفية</p><h2 class="sec-t">موقع تعريفي احترافي لمشروعك</h2>
-  <p class="sec-p">موقع يعرض خدماتك ومنتجاتك ومعلومات التواصل بتصميم متوافق مع الجوال والحاسوب، ويُحدَّد سعره النهائي حسب احتياج مشروعك.</p>
-  <ul style="margin-top:1.75rem">
-   <li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-file-lines"></i></span><b>عدد صفحات الموقع</b></li>
-   <li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-server"></i></span><b>الاستضافة</b></li>
-   <li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-globe"></i></span><b>الدومين (اسم النطاق)</b></li></ul>
-  <div class="cta"><a class="btn-whatsapp" id="webBtn" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> اطلب عرض سعر لموقعك</a></div></div>
- <div class="price-card price-card-featured"><p style="font-size:.88rem;font-weight:700;color:var(--text-muted)">تبدأ الأسعار من</p>
-  <div class="amt"><b style="font-size:3rem">250</b><span>ر.س</span></div>
-  <p class="d">حسب عدد الصفحات، والاستضافة، والدومين.</p>
-  <ul style="border-top:1px solid var(--border-color);margin-top:1.5rem;padding-top:1.5rem"><li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-check"></i></span>تصميم متوافق مع الجوال والحاسوب</li><li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-check"></i></span>عرض الخدمات والمنتجات ومعلومات التواصل</li><li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-check"></i></span>تجهيز الاستضافة والدومين</li></ul></div>
+<section id="web" class="pad"><div class="wrap">
+ <p class="kicker">تصميم المواقع التعريفية</p>
+ <h2 class="sec-t">احصل على موقع تعريفي احترافي لمشروعك</h2>
+ <div class="pgrid two" style="align-items:start">
+  <article class="price-card"><h3 style="margin-top:0">الباقة الأساسية</h3><p class="d">تصلح لأصحاب المهن والمشاريع الصغيرة.</p>
+   <div class="amt"><b>380</b><span>ر.س</span></div>
+   <h4>تشمل:</h4><ul><li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-check"></i></span><span>4 صفحات: من نحن، خدماتنا، آراء العملاء، تواصل معنا.</span></li><li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-check"></i></span><span>تصميم متوافق مع جميع الأجهزة والشاشات.</span></li><li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-check"></i></span><span>ربط الواتساب.</span></li><li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-check"></i></span><span>ربط فيسبوك + إنستجرام.</span></li><li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-check"></i></span><span>رابط موقعنا في أسفل الموقع.</span></li></ul>
+   <div class="pb"><a class="btn-brand w-full" target="_blank" rel="noopener" data-msg="مرحباً، أرغب في طلب باقة الموقع التعريفي «الأساسية» بسعر 380 ر.س."><i class="fa-brands fa-whatsapp"></i> اطلب هذه الباقة</a></div></article>
+  <article class="price-card"><h3 style="margin-top:0">الباقة المميزة</h3><p class="d">تصلح للمشاريع الصغيرة والمتوسطة.</p>
+   <div class="amt"><b>560</b><span>ر.س</span></div>
+   <h4>تشمل:</h4><ul><li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-check"></i></span><span>5 صفحات: من نحن، خدماتنا، أعمالنا، آراء العملاء، تواصل معنا.</span></li><li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-check"></i></span><span>تصميم متوافق مع جميع الأجهزة والشاشات.</span></li><li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-check"></i></span><span>ربط الواتساب.</span></li><li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-check"></i></span><span>ربط خرائط جوجل.</span></li><li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-check"></i></span><span>ربط عناوين التواصل الاجتماعي حسب الطلب.</span></li><li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-check"></i></span><span>التسويق والنشر في المجموعات مجاناً لمدة شهر، كل أسبوع مرتين.</span></li></ul>
+   <div class="pb"><a class="btn-brand w-full" target="_blank" rel="noopener" data-msg="مرحباً، أرغب في طلب باقة الموقع التعريفي «المميزة» بسعر 560 ر.س."><i class="fa-brands fa-whatsapp"></i> اطلب هذه الباقة</a></div></article>
+ </div>
+ <div class="red-notes"><ol>
+  <li class="feature-line"><span class="feature-dot" style="font-size:.8rem">1</span><span>الأسعار لا تشمل قيمة النطاق (الدومين).</span></li>
+  <li class="feature-line"><span class="feature-dot" style="font-size:.8rem">2</span><span>الموقع مبني بالكامل على منصة سحابية، ولا يمكن نقله أو تنزيله.</span></li>
+  <li class="feature-line"><span class="feature-dot" style="font-size:.8rem">3</span><span>نوفر لك نطاقاً مخصصاً إذا رغبت في ذلك، والسعر حسب النطاق.</span></li>
+ </ol></div>
+ <div style="text-align:center;margin-top:3rem"><h3 style="font-size:1.5rem">وثّق أعمالك وآراء عملائك، واطلب موقعك الآن</h3>
+  <div class="cta" style="justify-content:center"><a class="btn-whatsapp" id="webBtn" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> اطلب موقعك الآن</a></div></div>
 </div></section>
 <section style="padding:.5rem 0 5rem"><div class="wrap"><div class="band"><h2>لم تجد الباقة المناسبة لمشروعك؟</h2><p>أخبرنا عن مشروعك وأهدافك وميزانيتك، وسنقترح عليك الحل والباقة الأنسب لك.</p><div class="cta"><a class="btn-whatsapp" href="https://wa.me/967783619421" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> تواصل عبر واتساب</a><a class="btn-line" href="/#contact">اطلب استشارة عبر النموذج</a></div></div></div></section>
 </main>
 <footer class="site">
  <div class="wrap">
   <div class="fg">
-   <div><img src="/images/logo-footer.png" alt="أحمد التميمي للتسويق الرقمي">
+   <div><img src="/images/logo-footer.png" alt="أحمد التميمي للتسويق الرقمي" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'brand-text',textContent:'أحمد التميمي للتسويق الرقمي'}))">
     <p style="margin-top:1rem;max-width:24rem;font-size:.9rem">خدمات تسويق رقمي احترافية لأصحاب المشاريع المحلية والمحلات التجارية.</p>
     <p style="margin-top:.75rem;max-width:24rem;font-size:.75rem;color:var(--footer-muted)">نشاط تجاري مسجل رسمياً لدى مكتب وزارة التجارة والصناعة بمحافظة حضرموت.</p></div>
    <div><p class="t">روابط سريعة</p><nav><a href="/#services">خدماتنا</a><a href="/#portfolio">معرض الأعمال</a><a href="/#about">من نحن</a><a href="/#contact">تواصل معنا</a></nav></div>
@@ -107,7 +115,8 @@ design:[['باقة 10 تصاميم','عشرة تصاميم تسويقية جاه
 const lab={maps:'اطلب هذه الباقة',social:'اشترك في هذه الباقة',video:'اطلب الآن',design:'اطلب الآن'};
 for(const k in D)$('g-'+k).innerHTML=D[k].map(([n,d,p,c,was,f,li,lh,v,note,ic])=>`<article class="price-card${f?' price-card-featured':''}">${f?'<span class="price-badge"><i class="fa-solid fa-star"></i> الأكثر طلباً</span>':''}${ic?`<span class="service-icon"><i class="fa-solid fa-${ic}"></i></span>`:''}<h3 style="${ic?'':'margin-top:0'}">${n}</h3>${d?`<p class="d">${d}</p>`:''}<div class="amt"><b>${p}</b><span>${c}</span></div>${was?`<p class="was">بدلاً من <s>${was} ر.س</s></p>`:''}${note?`<p class="d" style="font-size:.78rem;margin-top:1rem">${note}</p>`:''}${li.length?`<h4>${lh}</h4><ul>${li.map(x=>`<li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-check"></i></span><span>${x}</span></li>`).join('')}</ul>`:''}${v?`<div class="val"><b>القيمة التي ستحصل عليها</b><p>${v}</p></div>`:''}<div class="pb"><a class="btn-brand w-full" target="_blank" rel="noopener" href="${wa('مرحباً، أرغب في '+(k==='social'?'الاشتراك في':'طلب')+' «'+n+'» بسعر '+p+' '+c+'.')}"><i class="fa-brands fa-whatsapp"></i> ${lab[k]}</a></div></article>`).join('');
 $('notes').innerHTML=['تشمل الباقات خطة المحتوى المنشور حسب أهداف النشاط.','الباقات لا تشمل الإعلانات الممولة، فقط إدارة الصفحة وحساب إنستجرام حسب ما هو موضح في المهام.','الاشتراك في الباقات شهري، وتُدفع قيمة الاشتراك مقدماً، وتُنفّذ الخدمة خلال 24 ساعة من استلام إشعار الدفع.','على العميل توفير الوسائط من صور وفيديوهات والمواد التسويقية.'].map((t,i)=>`<li class="feature-line"><span class="feature-dot" style="font-size:.8rem">${i+1}</span><span>${t}</span></li>`).join('');
-$('webBtn').href=wa('مرحباً، أرغب في عرض سعر لتصميم موقع تعريفي لمشروعي. تبدأ الأسعار من 250 ر.س حسب عدد الصفحات والاستضافة والدومين.');
+$('webBtn').href=wa('مرحباً، أرغب في طلب موقع تعريفي لمشروعي.');
+document.querySelectorAll('[data-msg]').forEach(a=>a.href=wa(a.dataset.msg));
 
 </script>
 <script src="/promo.js" defer></script>
