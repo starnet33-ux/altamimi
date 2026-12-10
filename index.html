@@ -30,6 +30,35 @@
     });
   }
 </script>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const openBtn = document.getElementById('bg');
+    const closeBtn = document.getElementById('bx');
+    const menu = document.getElementById('ov');
+
+    if (openBtn && menu) {
+      openBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        menu.style.cssText = 'display: flex !important; position: fixed !important; inset: 0 !important; width: 100% !important; height: 100vh !important; background: #ffffff !important; z-index: 99999 !important; flex-direction: column !important; padding: 1.5rem !important; opacity: 1 !important; visibility: visible !important; pointer-events: auto !important;';
+      });
+    }
+
+    if (closeBtn && menu) {
+      closeBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        menu.style.display = 'none';
+      });
+    }
+
+    if (menu) {
+      menu.querySelectorAll('a').forEach(function(link) {
+        link.addEventListener('click', function() {
+          menu.style.display = 'none';
+        });
+      });
+    }
+  });
+</script>
 
  <body>
 <header class="site-header">
