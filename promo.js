@@ -1,19 +1,28 @@
 (function(){
-  // نهاية العرض: 1 يناير 2027 بتوقيت الجهاز. عدّل التاريخ لتمديد العرض.
+  // نهاية العرض: 1 يناير 2027 (نهاية السنة) بتوقيت جهاز الزائر. عدّل التاريخ لتمديد العرض.
   var END=new Date('2027-01-01T00:00:00').getTime();
   if(Date.now()>=END)return;
-  var msg='مرحبًا، أرغب في الاستفادة من عرض نهاية السنة لتصميم الموقع التعريفي بـ 550 ر.س';
+  var msg='مرحباً، أرغب في الاستفادة من عرض نهاية السنة: الباقة الأساسية لتصميم موقع تعريفي بسعر 199 ر.س بدل 380 ر.س.';
   var el=document.createElement('div');
   el.className='pm';el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');el.setAttribute('aria-labelledby','pmT');
   el.innerHTML='<div class="pm-box">'+
-   '<button class="pm-x" type="button" aria-label="إغلاق النافذة">✕</button>'+
-   '<span class="pm-tag">عرض نهاية السنة – لفترة محدودة</span>'+
-   '<h2 id="pmT">صمّم موقعك التعريفي الآن</h2>'+
-   '<p>موقع تعريفي احترافي لنشاطك أو محلك، يشمل <strong>دومين خاص وبريد إلكتروني احترافي</strong>.</p>'+
-   '<div class="pm-price"><div><s>800 ر.س</s><b>550 ر.س</b></div><small>وفّر 250 ريالًا وابدأ حضورك الرقمي</small></div>'+
-   '<div class="pm-cd" aria-live="off"><div><b data-u="d">00</b><span>يوم</span></div><div><b data-u="h">00</b><span>ساعة</span></div><div><b data-u="m">00</b><span>دقيقة</span></div><div><b data-u="s">00</b><span>ثانية</span></div></div>'+
-   '<a class="btn-whatsapp w-full" target="_blank" rel="noopener" href="https://wa.me/967783619421?text='+encodeURIComponent(msg)+'">احجز العرض عبر واتساب الآن</a>'+
-   '</div>';
+   '<div class="pm-top">'+
+    '<button class="pm-x" type="button" aria-label="إغلاق النافذة">✕</button>'+
+    '<span class="pm-tag">🔥 عرض نهاية السنة</span>'+
+    '<h2 id="pmT">نبني لك موقع تعريفي <em>يعزز مكانتك في السوق</em></h2>'+
+    '<div class="pm-off" aria-label="خصم 47 بالمئة"><span>خصم</span><b>47%</b></div>'+
+   '</div>'+
+   '<div class="pm-body">'+
+    '<div class="pm-pkg">الباقة الأساسية</div>'+
+    '<div class="pm-for">تصلح لأصحاب المهن والمشاريع الصغيرة</div>'+
+    '<div class="pm-price"><s>380 ر.س</s><b>199</b><span>ر.س فقط</span></div>'+
+    '<span class="pm-save">وفّر 181 ر.س</span>'+
+    '<div class="pm-feat"><i>4 صفحات</i><i>متوافق مع كل الأجهزة</i><i>ربط واتساب</i><i>فيسبوك + إنستجرام</i></div>'+
+    '<div class="pm-end">⏳ ينتهي العرض بنهاية السنة</div>'+
+    '<div class="pm-cd" aria-live="off"><div><b data-u="d">00</b><span>يوم</span></div><div><b data-u="h">00</b><span>ساعة</span></div><div><b data-u="m">00</b><span>دقيقة</span></div><div><b data-u="s">00</b><span>ثانية</span></div></div>'+
+    '<a class="pm-go" target="_blank" rel="noopener" href="https://wa.me/967783619421?text='+encodeURIComponent(msg)+'">اطلب الآن 👈</a>'+
+    '<p class="pm-note">الأسعار لا تشمل قيمة النطاق (الدومين)</p>'+
+   '</div></div>';
   document.body.appendChild(el);
   var closeBtn=el.querySelector('.pm-x'),last=null,timer;
   var f=function(n){return String(n).padStart(2,'0')};
