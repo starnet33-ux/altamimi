@@ -17,7 +17,21 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<script>
+  const menuBtn = document.getElementById('bg');
+  const closeBtn = document.getElementById('bx');
+  const mobileMenu = document.getElementById('ov');
+
+  if (menuBtn && closeBtn && mobileMenu) {
+    menuBtn.onclick = () => mobileMenu.classList.add('open');
+    closeBtn.onclick = () => mobileMenu.classList.remove('open');
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.onclick = () => mobileMenu.classList.remove('open');
+    });
+  }
+</script>
+
+ <body>
 <header class="site-header">
  <div class="wrap nav">
   <a href="/#top" aria-label="أحمد التميمي للتسويق الرقمي – الصفحة الرئيسية"><img src="/images/logo.png" alt="أحمد التميمي للتسويق الرقمي"></a>
