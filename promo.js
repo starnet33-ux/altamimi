@@ -1,8 +1,9 @@
 (function(){
-  // نهاية العرض: 1 يناير 2027 (نهاية السنة) بتوقيت جهاز الزائر. عدّل التاريخ لتمديد العرض.
+  // نهاية العرض: 1 يناير 2027 (نهاية السنة) بتوقيت جهاز الزائر، أو عند اكتمال أول 10 عملاء أيهما أقرب.
+  // إذا اكتمل العدد قبل ذلك: غيّر END إلى تاريخ قديم مثل '2020-01-01' فتختفي النافذة.
   var END=new Date('2027-01-01T00:00:00').getTime();
   if(Date.now()>=END)return;
-  var msg='مرحباً، أرغب في الاستفادة من عرض نهاية السنة: الباقة الأساسية لتصميم موقع تعريفي بسعر 199 ر.س بدل 380 ر.س.';
+  var msg='مرحباً، أرغب في الاستفادة من عرض نهاية السنة: الباقة الأساسية لتصميم موقع تعريفي بسعر 199 ر.س بدل 380 ر.س (لأول 10 مشاريع أو مهنيين).';
   var el=document.createElement('div');
   el.className='pm';el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');el.setAttribute('aria-labelledby','pmT');
   el.innerHTML='<div class="pm-box">'+
@@ -18,7 +19,8 @@
     '<div class="pm-price"><s>380 ر.س</s><b>199</b><span>ر.س فقط</span></div>'+
     '<span class="pm-save">وفّر 181 ر.س</span>'+
     '<div class="pm-feat"><i>4 صفحات</i><i>متوافق مع كل الأجهزة</i><i>ربط واتساب</i><i>فيسبوك + إنستجرام</i></div>'+
-    '<div class="pm-end">⏳ ينتهي العرض بنهاية السنة</div>'+
+    '<div class="pm-first">🎯 لأول 10 مشاريع أو مهنيين فقط</div>'+
+    '<div class="pm-end">⏳ ينتهي العرض بنهاية السنة أو باكتمال العدد، أيهما أقرب</div>'+
     '<div class="pm-cd" aria-live="off"><div><b data-u="d">00</b><span>يوم</span></div><div><b data-u="h">00</b><span>ساعة</span></div><div><b data-u="m">00</b><span>دقيقة</span></div><div><b data-u="s">00</b><span>ثانية</span></div></div>'+
     '<a class="pm-go" target="_blank" rel="noopener" href="https://wa.me/967783619421?text='+encodeURIComponent(msg)+'">اطلب الآن 👈</a>'+
     '<p class="pm-note">الأسعار لا تشمل قيمة النطاق (الدومين)</p>'+
