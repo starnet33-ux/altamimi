@@ -8,7 +8,7 @@
 <meta name="keywords" content="التسويق الرقمي في اليمن">
 <meta property="og:title" content="أحمد التميمي للتسويق الرقمي">
 <meta property="og:description" content="خدمات التسويق الرقمي في اليمن: خرائط Google، إدارة الصفحات، الحملات الإعلانية.">
-<meta property="og:image" content="/hero.jpg">
+<meta property="og:image" content="/images/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,77 +17,27 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link rel="stylesheet" href="/style.css">
 </head>
-<script>
-  const menuBtn = document.getElementById('bg');
-  const closeBtn = document.getElementById('bx');
-  const mobileMenu = document.getElementById('ov');
-
-  if (menuBtn && closeBtn && mobileMenu) {
-    menuBtn.onclick = () => mobileMenu.classList.add('open');
-    closeBtn.onclick = () => mobileMenu.classList.remove('open');
-    mobileMenu.querySelectorAll('a').forEach(link => {
-      link.onclick = () => mobileMenu.classList.remove('open');
-    });
-  }
-</script>
-<script>
-  document.addEventListener('DOMContentLoaded', function() {
-    const openBtn = document.getElementById('bg');
-    const closeBtn = document.getElementById('bx');
-    const menu = document.getElementById('ov');
-
-    if (openBtn && menu) {
-      openBtn.addEventListener('click', function(e) {
-        e.preventDefault();
-        menu.style.cssText = 'display: flex !important; position: fixed !important; inset: 0 !important; width: 100% !important; height: 100vh !important; background: #ffffff !important; z-index: 99999 !important; flex-direction: column !important; padding: 1.5rem !important; opacity: 1 !important; visibility: visible !important; pointer-events: auto !important;';
-      });
-    }
-
-    if (closeBtn && menu) {
-      closeBtn.addEventListener('click', function(e) {
-        e.preventDefault();
-        menu.style.display = 'none';
-      });
-    }
-
-    if (menu) {
-      menu.querySelectorAll('a').forEach(function(link) {
-        link.addEventListener('click', function() {
-          menu.style.display = 'none';
-        });
-      });
-    }
-  });
-</script>
-
- <body>
+<body>
 <header class="site-header">
  <div class="wrap nav">
-  <a href="/#top" aria-label="أحمد التميمي للتسويق الرقمي – الصفحة الرئيسية"><img src="/images/logo.png" alt="أحمد التميمي للتسويق الرقمي"></a>
+  <a href="/#top" aria-label="أحمد التميمي للتسويق الرقمي – الصفحة الرئيسية"><img src="/images/logo.png" alt="أحمد التميمي للتسويق الرقمي" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'brand-text',textContent:'أحمد التميمي للتسويق الرقمي'}))"></a>
   <nav class="links" aria-label="القائمة الرئيسية">
-<a href="#top">الرئيسية</a><a href="#services">خدماتنا</a><a href="#portfolio">أعمالنا</a><a href="#about">من نحن</a><a href="#testimonials">آراء العملاء</a><a href="#contact">تواصل معنا</a>
-
+   <a href="/#top">الرئيسية</a><a href="/#services">خدماتنا</a><a href="/#portfolio">أعمالنا</a><a href="/#about">من نحن</a><a href="/#contact">تواصل معنا</a>
   </nav>
   <a class="btn-brand d" href="https://wa.me/967783619421" target="_blank" rel="noopener">اطلب استشارة</a>
   <button class="burger" id="bg" aria-label="فتح القائمة"><i class="fa-solid fa-bars"></i></button>
-<div class="ov" id="ov">
-  <div class="ov-top">
-    <a href="#top"><img src="/images/logo.png" alt="أحمد التميمي للتسويق الرقمي" style="height:3rem"></a>
-    <button class="burger" id="bx" aria-label="إغلاق القائمة"><i class="fa-solid fa-xmark"></i></button>
-  </div>
+ </div>
+ <div class="ov" id="ov">
+  <div class="ov-top"><a href="/#top"><img src="/images/logo.png" alt="أحمد التميمي للتسويق الرقمي" style="height:3rem" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'brand-text',textContent:'أحمد التميمي للتسويق الرقمي'}))"></a><button class="burger" id="bx" aria-label="إغلاق القائمة" style="display:inline-flex;align-items:center;justify-content:center"><i class="fa-solid fa-xmark"></i></button></div>
   <nav>
-    <a href="#top"><span>الرئيسية</span><i class="fa-solid fa-house"></i></a>
-    <a href="#services"><span>خدماتنا</span><i class="fa-solid fa-layer-group"></i></a>
-    <a href="#portfolio"><span>أعمالنا</span><i class="fa-solid fa-briefcase"></i></a>
-    <a href="#about"><span>من نحن</span><i class="fa-solid fa-circle-info"></i></a>
-    <a href="#testimonials"><span>آراء العملاء</span><i class="fa-solid fa-star"></i></a>
-    <a href="#contact"><span>تواصل معنا</span><i class="fa-solid fa-envelope"></i></a>
+   <a href="/#top"><span>الرئيسية</span><i class="fa-solid fa-house"></i></a>
+   <a href="/#services"><span>خدماتنا</span><i class="fa-solid fa-layer-group"></i></a>
+   <a href="/#portfolio"><span>أعمالنا</span><i class="fa-solid fa-briefcase"></i></a>
+   <a href="/#about"><span>من نحن</span><i class="fa-solid fa-circle-info"></i></a>
+   <a href="/#contact"><span>تواصل معنا</span><i class="fa-solid fa-envelope"></i></a>
   </nav>
-  <a class="btn-whatsapp w-full" href="https://wa.me/96778619421" target="_blank" rel="noopener" style="max-width:36rem;margin:auto">
-    <i class="fa-brands fa-whatsapp"></i> تواصل عبر واتساب
-  </a>
-</div>
-
+  <a class="btn-whatsapp w-full" href="https://wa.me/967783619421" target="_blank" rel="noopener" style="max-width:36rem;margin:auto"><i class="fa-brands fa-whatsapp"></i> اطلب استشارة مجانية عبر واتساب</a>
+ </div>
 </header>
 <main id="top">
 <section class="hero"><div class="wrap hero-grid">
@@ -105,7 +55,7 @@
 <section id="services" class="pad surface"><div class="wrap">
  <p class="kicker">خدماتنا التسويقية</p>
  <h2 class="sec-t">حلول متكاملة لبناء حضور رقمي احترافي</h2>
- <p class="sec-p">نقدم مجموعة من الخدمات التي تساعد مشروعك على الظهور أمام العملاء المناسبين، وتقديم صورة احترافية موثوقة عبر الإنترنت.</p>
+ <p class="sec-p">أقدّم مجموعة من الخدمات التي تساعد مشروعك على الظهور أمام العملاء المناسبين، وتقديم صورة احترافية موثوقة عبر الإنترنت.</p>
  <div class="grid" id="svc"></div>
  <div class="center"><a class="btn-whatsapp" href="https://wa.me/967783619421?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D8%AB%20%D9%85%D8%B9%D9%83%D9%85%20%D8%B9%D9%86%20%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82%20%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> تحدّث معنا عن احتياج مشروعك</a></div>
 </div></section>
@@ -119,7 +69,7 @@
 
 <section id="portfolio" class="pad surface"><div class="wrap">
  <p class="kicker">معرض الأعمال</p><h2 class="sec-t">نماذج من الأعمال والخدمات</h2>
- <p class="sec-p">بعض نماذج توضّح طبيعة الخدمات التي نقدمها للمشاريع المحلية والمحلات التجارية، .</p>
+ <p class="sec-p">نماذج توضّح طبيعة الخدمات التي أقدّمها للمشاريع المحلية والمحلات التجارية، ونضيف الأعمال الجديدة باستمرار.</p>
  <div class="grid" id="pf"></div>
  <div class="center"><a class="btn-brand" href="https://wa.me/967783619421" target="_blank" rel="noopener">اسأل عن خدمة تناسب مشروعك <i class="fa-solid fa-arrow-left"></i></a></div>
 </div></section>
@@ -127,8 +77,8 @@
 <section id="about" class="pad"><div class="wrap about">
  <div><p class="kicker">من نحن</p><h2 class="sec-t">من نحن؟</h2>
   <div class="sec-p" style="max-width:none">
-   <p>أحمد التميمي للتسويق الرقمي نشاط خدمي مسجل رسمياً لدى مكتب وزارة التجارة والصناعة بمحافظة حضرموت، نعمل من خلاله على تقديم خدمات التسويق الرقمي لأصحاب المشاريع المحلية والأنشطة التجارية بنظام عمل عن بعد.</p>
-   <p>بدأت رحلتي في مجال التسويق الرقمي عام 2016، واكتسبت خبرة عملية في ادارة الصفحات وخرائط جوجل، والان اوظف الذكاء الاصطناعي في مساعدتي على تطويرالحضور الرقمي للانشطة التجارية والمشاريع المحلية سواء في اليمن او الوطن العربي ونسعى على تحسين ظهور الانشطة التجارية والمشاريع المحلية وبناء حضور رقمي احترافي يساعد على الوصول إلى عملاء جدد وتحقيق نتائج قابلة للقياس وتتجاوز التوقعات..</p></div>
+   <p>أحمد التميمي للتسويق الرقمي نشاط تجاري مسجل رسمياً لدى مكتب وزارة التجارة والصناعة بمحافظة حضرموت، أعمل من خلاله على تقديم خدمات التسويق الرقمي لأصحاب المشاريع المحلية والأنشطة التجارية بنظام عمل عن بعد.</p>
+   <p>بدأت رحلتي في مجال التسويق والتجارة الرقمية عام 2016، واكتسبت خبرة عملية في التسويق والمبيعات وإدارة المشاريع، وأسعى إلى مساعدة الأنشطة التجارية على تحسين ظهورها الرقمي وبناء حضور احترافي يساعدها على الوصول إلى عملائها المستهدفين.</p></div>
   <div class="cta"><a class="btn-brand" href="#contact">تواصل معنا</a><a class="btn-line" href="#portfolio">استعرض أعمالنا</a></div></div>
  <div class="ph"><div class="im"><img src="/images/about.jpg" alt="العمل على تخطيط حملة تسويق رقمي" loading="lazy"></div></div>
 </div></section>
@@ -139,34 +89,24 @@
   <div class="qnav"><button class="qb" id="qp" aria-label="الشهادة السابقة"><i class="fa-solid fa-chevron-right"></i></button><div class="dots" id="dots"></div><button class="qb" id="qn" aria-label="الشهادة التالية"><i class="fa-solid fa-chevron-left"></i></button></div></div>
 </div></section>
 
-<section id="contact" style="padding:5rem 0;background:var(--bg-alt)">
-  <div class="container" style="max-width:650px;margin:0 auto;text-align:center">
-    <div style="display:inline-flex;align-items:center;justify-content:center;gap:.5rem;color:var(--brand);font-weight:700;font-size:.9rem;margin-bottom:.75rem">
-      <span style="width:24px;height:2px;background:var(--brand)"></span>
-      <span>تواصل معنا</span>
-    </div>
-    <h2 style="font-size:clamp(1.75rem,3vw,2.4rem);font-weight:800;margin-bottom:1rem;line-height:1.3;color:#dc2626">هل تريد أن يظهر مشروعك أمام المزيد من العملاء؟</h2>
-    <p style="color:var(--text-muted);font-size:1.05rem;line-height:1.7;margin-bottom:2rem">دعنا نساعدك على تحسين حضور مشروعك الرقمي. تواصل معنا للحصول على استشارة أولية والتعرّف على الحلول المناسبة لنشاطك.</p>
-    
-    <a href="https://wa.me/967783619421" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;gap:.6rem;background:#25D366;color:#fff;font-weight:700;padding:1rem 1.5rem;border-radius:12px;text-decoration:none;margin-bottom:1.5rem;font-size:1.05rem">
-      <span>تواصل عبر واتساب</span>
-    </a>
-
-    <div style="background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:1.25rem">
-      <strong style="display:block;margin-bottom:.35rem;font-size:1rem">استشارة أولية مجانية</strong>
-      <span style="color:var(--text-muted);font-size:.92rem">نستمع لفكرة مشروعك ونقترح المسار الأنسب لتحقيق أهدافك دون أي التزام مبدئي.</span>
-    </div>
-  </div>
-</section>
-
-
-
+<section id="contact" class="pad"><div class="wrap contact">
+ <div><p class="kicker">تواصل معنا</p><h2 class="sec-t">هل تريد أن يظهر مشروعك أمام المزيد من العملاء؟</h2>
+  <p class="sec-p">دعنا نساعدك على تحسين حضور مشروعك الرقمي. تواصل معنا للحصول على استشارة أولية والتعرّف على الحلول المناسبة لنشاطك.</p>
+  <div style="margin-top:2rem;display:grid;gap:1rem"><a class="btn-whatsapp" href="https://wa.me/967783619421" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> تواصل عبر واتساب</a>
+   <div class="chips2"><a class="chip2" href="tel:+967783619421"><i class="fa-solid fa-phone"></i><span dir="ltr">+967 783 619 421</span></a><a class="chip2" href="tel:+967771085200"><i class="fa-solid fa-phone"></i><span dir="ltr">+967 771 085 200</span></a></div></div>
+  <div class="box"><b>استشارة أولية مجانية</b><p>نستمع لفكرة مشروعك ونقترح المسار الأنسب لتحقيق أهدافك دون أي التزام مبدئي.</p></div></div>
+ <form id="f"><h3>اطلب استشارة أولية</h3><p style="font-size:.88rem;color:var(--text-muted);margin-top:-.5rem">أخبرنا عن مشروعك وسنتواصل معك في أقرب وقت.</p>
+  <div><label for="n">الاسم</label><input id="n" required autocomplete="name" placeholder="اسمك الكامل"></div>
+  <div><label for="e">البريد الإلكتروني</label><input id="e" type="email" dir="ltr" autocomplete="email" placeholder="you@example.com"></div>
+  <div><label for="p">رقم الواتساب</label><input id="p" type="tel" dir="ltr" required autocomplete="tel" placeholder="+967 7XX XXX XXX"></div>
+  <div><label for="m">رسالتك</label><textarea id="m" rows="4" required placeholder="اكتب نبذة عن مشروعك والخدمة التي تحتاجها"></textarea></div>
+  <button class="btn-brand w-full" type="submit">إرسال الرسالة</button></form>
 </div></section>
 </main>
 <footer class="site">
  <div class="wrap">
   <div class="fg">
-   <div><img src="/images/logo-footer.png" alt="أحمد التميمي للتسويق الرقمي">
+   <div><img src="/images/logo-footer.png" alt="أحمد التميمي للتسويق الرقمي" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'brand-text',textContent:'أحمد التميمي للتسويق الرقمي'}))">
     <p style="margin-top:1rem;max-width:24rem;font-size:.9rem">خدمات تسويق رقمي احترافية لأصحاب المشاريع المحلية والمحلات التجارية.</p>
     <p style="margin-top:.75rem;max-width:24rem;font-size:.75rem;color:var(--footer-muted)">نشاط تجاري مسجل رسمياً لدى مكتب وزارة التجارة والصناعة بمحافظة حضرموت.</p></div>
    <div><p class="t">روابط سريعة</p><nav><a href="/#services">خدماتنا</a><a href="/#portfolio">معرض الأعمال</a><a href="/#about">من نحن</a><a href="/#contact">تواصل معنا</a></nav></div>
@@ -202,10 +142,12 @@ const svc=[['location-dot','إدارة خرائط Google','إضافة نشاطك
 ['globe','تصميم المواقع التعريفية','تصميم موقع تعريفي احترافي لمشروعك يعرض خدماتك ومنتجاتك ومعلومات التواصل، بتصميم متوافق مع الجوال والحاسوب يسهّل وصول العملاء إليك.','web']];
 $('svc').innerHTML=svc.map(([i,t,d,a])=>`<article class="service-card"><span class="service-icon"><i class="fa-solid fa-${i}"></i></span><h3>${t}</h3><p>${d}</p>${a?`<a href="/prices#${a}" class="btn-line w-full">اكتشف الأسعار <i class="fa-solid fa-arrow-left"></i></a>`:`<a href="${wa('مرحباً، أرغب في معرفة سعر الحملات الإعلانية الممولة حسب الجمهور المستهدف وهدف الحملة.')}" target="_blank" rel="noopener" class="btn-whatsapp w-full"><i class="fa-brands fa-whatsapp"></i> تواصل لمعرفة السعر</a>`}</article>`).join('');
 $('why-l').innerHTML=['خبرة عملية في التسويق الرقمي منذ عام 2016.','حلول تسويقية تناسب احتياجات المشاريع المحلية والمحلات التجارية.','خدمات متنوعة تبني الحضور الرقمي وتحسّنه من عدة جوانب.','توظيف أدوات الذكاء الاصطناعي في صناعة المحتوى الإعلاني.','اهتمام بجودة التنفيذ ووضوح التواصل مع العملاء.','نشاط تجاري مسجل رسمياً لدى مكتب وزارة التجارة والصناعة بحضرموت.'].map(t=>`<li class="feature-line"><span class="feature-dot"><i class="fa-solid fa-check"></i></span><span>${t}</span></li>`).join('');
-const works=[['work2.png','خرائط Google','إضافة وكالة سفريات على خرائط جوجل مع تأكيد ملكية المكان','إضافة الوكالة إلى خرائط Google مع تأكيد الملكية، وتجهيز بيانات النشاط وموقعه ومعلومات التواصل، ليتمكن العملاء من العثور عليها والوصول إليها بسهولة.'],
-['work4.jpeg','الحملات الإعلانية الممولة','حملة إعلانية لمركز طب الأسنان في المكلا','إعداد حملة ممولة على فيسبوك وإنستجرام مع تحديد الجمهور المستهدف وصياغة محتوى إعلاني جاذب، مما ساعد على زيادة الاستفسارات والوصول إلى مرضى جدد.'],
+const works=[
+['work7.jpg','تصميم المواقع التعريفية','موقع تعريفي لنشاط طاقة شمسية في عدن','تصميم موقع تعريفي احترافي لنشاط تجاري في عدن يقدّم توريد وتركيب منظومات الطاقة الشمسية، بخبرة تتجاوز 15 عاماً في السوق وكان حضوره الرقمي مقتصراً على صفحة فيسبوك. نُفّذ الموقع في أقل من 24 ساعة، ويعرّف الزائر بمن هو، وماذا يقدّم، ولماذا يثق به، مع ربط صفحة فيسبوك وخرائط جوجل ومراجعاتها والواتساب مباشرة لفريق المبيعات.'],
+['work2.png','خرائط Google','إضافة وكالة سفريات على خرائط جوجل مع تأكيد ملكية المكان','إضافة الوكالة إلى خرائط Google مع تأكيد الملكية، وتجهيز بيانات النشاط وموقعه ومعلومات التواصل، ليتمكن العملاء من العثور عليها والوصول إليها بسهولة.'],
+['work3.png','الحملات الإعلانية الممولة','حملة إعلانية لمركز طب الأسنان في المكلا','إعداد حملة ممولة على فيسبوك وإنستجرام مع تحديد الجمهور المستهدف وصياغة محتوى إعلاني جاذب، مما ساعد على زيادة الاستفسارات والوصول إلى مرضى جدد.'],
 ['work1.jpg','خرائط Google والفيديوهات الإعلانية','إضافة معرض سيارات على خرائط جوجل مع تأكيد ملكية + فيديوهات إعلانية بالذكاء الاصطناعي','إدارة ملف النشاط على خرائط Google وتحسين بياناته وموقعه، مع إنتاج فيديوهات إعلانية بالذكاء الاصطناعي بطريقة جذابة.'],
-['work3.png','الحملات الإعلانية الممولة','حملة إعلانية لمؤسسة طاقة شمسية','حملة ممولة على فيسبوك وإنستجرام لمؤسسة طاقة شمسية في المكلا مع تحديد الجمهور وضبط الميزانية، فزادت الاستفسارات والوصول إلى عملاء جدد من حضرموت والمهرة وشبوة.'],
+['work4.jpeg','الحملات الإعلانية الممولة','حملة إعلانية لمؤسسة طاقة شمسية','حملة ممولة على فيسبوك وإنستجرام لمؤسسة طاقة شمسية في المكلا مع تحديد الجمهور وضبط الميزانية، فزادت الاستفسارات والوصول إلى عملاء جدد من حضرموت والمهرة وشبوة.'],
 ['work5.jpeg','إدارة صفحات التواصل الاجتماعي','إدارة صفحات مركز خدمات السيارات','إنشاء وإدارة صفحات فيسبوك وإنستجرام وتنظيم المحتوى وجدولة المنشورات، مع تحسين المظهر العام لإبراز الخدمة وبناء صورة احترافية للنشاط.'],
 ['work6.png','تحويل صور المنتجات إلى تصاميم إبداعية','تصاميم تسويقية لمحل مستحضرات تجميل','تحويل صورة المنتج المصوّرة بالجوال إلى تصميم تسويقي احترافي يزيد الطلب.']];
 $('pf').innerHTML=works.map(([f,c,t,d])=>`<article class="porto-card"><div class="porto-media"><img src="/images/${f}" alt="${t}" loading="lazy"></div><div class="porto-body"><small>${c}</small><h3>${t}</h3><p>${d}</p></div></article>`).join('');
